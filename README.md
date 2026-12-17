@@ -1,6 +1,6 @@
-# DeepSeekHunter · 对话服务原型
+# DeepSeekHunter · FastAPI 对话服务架构
 
-Python / FastAPI 服务原型。项目将请求路由、供应商适配和本地持久化分开。下面描述代码中的接口，不代表外部服务当前可用或已完成生产部署。
+以统一的请求模型连接模型目录、对话路由和供应商适配层。FastAPI 负责请求分发，Pydantic 描述输入和输出，数据库模块集中处理连接与持久化。
 
 [应用入口](app/main.py) · [配置](app/config.py) · [请求模型](app/models.py) · [依赖](requirements.txt)
 
@@ -15,7 +15,7 @@ Python / FastAPI 服务原型。项目将请求路由、供应商适配和本地
 
 ## 本地检查
 
-在独立 Python 环境中执行以下命令。编译检查不启动服务，也不发送聊天内容。
+在独立 Python 环境中检查依赖一致性，并编译应用模块。
 
 ```bash
 python -m pip install -r requirements.txt
